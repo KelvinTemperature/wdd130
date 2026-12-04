@@ -347,6 +347,7 @@ textarea {
     height: 25rem;
     width: 100%;
     background-color: #DAC3A4;
+    position: relative;
 }
 
 .trips-call img {
@@ -360,8 +361,8 @@ textarea {
 
 .trips-call article {
     position: absolute;
-    bottom: -610px;
-    right: 400px;
+    top: 100px;
+    right: 130px;
     background-color: #6F7365;
     color: white;
     width: 320px;
