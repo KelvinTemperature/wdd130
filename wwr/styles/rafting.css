@@ -113,12 +113,98 @@ h1 {
     height: auto;
     color: black;
     background-color: #DBEFF2;
+}
 
+.hero p {
+    position: absolute;
+    top: 480px;
+    color: navy;
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-shadow: 0 0 40px black;
+    margin-left: 240px;
+}
+
+.hero a {
+    text-decoration: none;
+    background-color: #DAC3A4;
+    position: absolute;
+    top: 165px;
+    width: 20px;
+    color: black;
+    width: 100px;
+    font-size: 1.1rem;
+    padding: 8px;
+    margin-left: 340px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px black;
 }
 
 .hero article img {
     float: right;
     width: 125px;
+}
+
+.hero-trip {
+    position: relative;
+}
+
+.hero-trip img {
+    display: block;
+    width: 100%;
+    height: 350px;
+}
+
+.hero-trip .article {
+    position: absolute;
+    top: 10px;
+    width: 50%;
+    height: auto;
+    color: white;
+    font-family: Arial;
+    text-align: left;
+    background-color: rgb(0 0 0 /0.0);
+}
+
+.hero-trip .article h2 {
+    font-family: Arial Black;
+    font-size: 4rem;
+    font-weight: bold;
+    background-color: rgb(0 0 0 /0.0);
+    text-align: left;
+    text-shadow: 0 0 10px black;
+    margin: 0;
+    padding-left: 10px;
+    padding-top: 0;
+    padding-bottom: 0;
+}
+
+.hero-trip .article p {
+    font-weight: bold;
+    font-size: 1rem;
+    text-shadow: 0 0 30px black;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.hero-trip .article a {
+    color: black;
+    background-color: #FDD300;
+    font-weight: bold;
+    text-decoration: none;
+    text-align: center;
+    margin: 30px;
+    padding: 15px;
+    border-radius: 30px;
+    box-shadow: 0 0 10px black;
+}
+
+.yellow {
+    color: #FDD300;
+}
+
+.big {
+    font-size: 2rem;
 }
 
 section h2 {
@@ -225,4 +311,267 @@ iframe {
 textarea {
     flex: 1;
     margin-bottom: 10px;
+}
+
+.area {
+    display: grid;
+    justify-content: center;
+    text-align: center;
+    gap: 20rem;
+    margin: 7rem;
+    width: 840px;
+    max-width: 100%;
+}
+
+.area img {
+    height: 10rem;
+    width: 10rem;
+    margin: 15px;
+    border: 5px solid #E1D1BA;
+    box-shadow: 0 0 10px gray;
+    float: right;
+}
+
+.trips-call {
+    height: 25rem;
+    width: full;
+    background-color: #DAC3A4;
+    display: relative;
+}
+
+.trips-call img {
+    height: 22rem;
+    width: 25rem;
+    margin-left: 50px;
+    margin-top: 25px;
+    margin-bottom: 70px;
+    box-shadow: 0 0 30px gray;
+}
+
+.trips-call article {
+    position: absolute;
+    bottom: -610px;
+    right: 280px;
+    background-color: #6F7365;
+    color: white;
+    width: 320px;
+    height: 190px;
+    text-align: center;
+    font-size: 0.8rem;
+}
+
+.trips-call h2 {
+    color: white;
+}
+
+.trips-call a {
+    background-color: navy;
+    text-decoration: none;
+    color: white;
+    width: 70px;
+    font-size: 1rem;
+    box-shadow: 0 0 10px gray;
+    padding: 10px 10px;
+    margin-top: 1px;
+    border-radius: 4px;
+
+}
+
+.featured {
+    text-align: center;
+    color: navy;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+
+.featured h2 {
+    color: navy;
+    font-family: Arial;
+}
+
+.featured p {
+    margin-top: 0;
+}
+
+.featured div {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 7px;
+    width: 260px;
+    height: auto;
+    text-align: left;
+    margin: 10px;
+    padding: 0px;
+    border-radius: 20px;
+}
+
+.featured div figure {
+    width: 270px;
+    height: 420px;
+    background-color: white;
+    border: rgb(0 0 200 /0.5);
+    box-shadow: 0 0 10px gray;
+    border-radius: 10px;
+}
+
+.featured img {
+    width: 270px;
+    height: auto;
+    border-radius: 10px 10px 0 0;
+}
+
+.featured figure p {
+    margin: 0;
+}
+
+.featured a {
+    text-decoration: none;
+    text-align: center;
+    font-size: .8rem;
+    background-color: navy;
+    color: white;
+    margin: 70px;
+    margin-top: 5px;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-bottom: 5px;
+    padding-top: 5px;
+    width: 90px;
+    border-radius: 30px;
+}
+
+.trips-rows {
+    background-color: #E3ECF9;
+    border-radius: 10px;
+}
+
+.trips-rows h3 {
+    font: Arial;
+    background-color: navy;
+    color: white;
+    width: 180px;
+    padding: 5px;
+    border-radius: 10px 10px 0 0;
+}
+
+table {
+    border-collapse: collapse;
+    border: 2px solid rgb(140 140 140/0.3);
+    font-family: sans-serif;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+    width: 100%;
+    box-shadow: 0 0 7px gray;
+    background-color: white;
+}
+
+th,
+td {
+    border: 1px solid rgb(160 160 160);
+    padding: 5px 8px;
+    text-align: left;
+}
+
+thead th {
+    background-color: navy;
+    color: #fff;
+    font-weight: 700;
+}
+
+.equipment {
+    text-align: center;
+    margin-top: 20px;
+    padding: auto;
+    font-family: Arial;
+
+}
+
+.equipment h2 {
+    font-family: Arial;
+    color: navy;
+}
+
+.equipment div {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 1px;
+    color: navy;
+    margin-top: 20px;
+}
+
+.equipment div figure {
+    background-color: #DBEFF2;
+    text-align: center;
+    width: 130px;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+.equipment img {
+    width: 100%;
+    height: 90px;
+    border-radius: 10px 10px 0 0;
+}
+
+/* Hide checkbox */
+#booking-toggle {
+    display: none;
+}
+
+/* Style Book Now */
+.book-btn {
+    display: absolute;
+    padding: 12px 25px;
+    background-color: navy;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+    top: 65px;
+    margin-left: 370px;
+    box-shadow: 0 0 10px black;
+}
+
+/* Hide form initially */
+.booking {
+    display: none;
+    position: absolute;
+    top: 60%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: white;
+    padding: 35px;
+    width: 350px;
+    z-index: 10;
+}
+
+/* Show form when checkbox is checked */
+#booking-toggle:checked ~ .booking {
+    display: block;
+}
+
+label {
+    text-align: right;
+    padding-right: 1rem;
+    margin: 5px;
+}
+
+input {
+    padding: 0.5rem;
+    font-size: 1.3rem;
+    margin: 5px;
+}
+
+button {
+    width: 300px;
+    margin: 0 auto;
+    padding: 10px;
+    border: none;
+    border-radius: 1rem;
+    background-color: navy;
+    color: white;
+}
+
+button:hover,
+button:focus-visible {
+    background-color: darkgreen;
 }
