@@ -345,9 +345,8 @@ textarea {
 
 .trips-call {
     height: 25rem;
-    width: full;
+    width: 100%;
     background-color: #DAC3A4;
-    display: relative;
 }
 
 .trips-call img {
@@ -457,7 +456,7 @@ textarea {
 }
 
 .trips-rows h3 {
-    font: Arial;
+    font-family: Arial;
     background-color: navy;
     color: white;
     width: 180px;
@@ -492,7 +491,6 @@ thead th {
 .equipment {
     text-align: center;
     margin-top: 20px;
-    padding: auto;
     font-family: Arial;
 
 }
@@ -531,7 +529,6 @@ thead th {
 
 /* Style Book Now */
 .book-btn {
-    display: absolute;
     padding: 12px 25px;
     background-color: navy;
     color: white;
